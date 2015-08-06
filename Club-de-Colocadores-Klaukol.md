@@ -1,1 +1,1 @@
-http://parexklaukol.com.ar/_colocadores/
+http://parexklaukol.com.ar/colocadores/
